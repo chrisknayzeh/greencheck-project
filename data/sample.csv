@@ -1,0 +1,9 @@
+product_id,product_name,certification,cert_expiry,composition_total_pct,recycled_claim_pct,recycled_documented_pct,evidence_url
+ECO-GRD-0001,Gourde Loop,EU Ecolabel,2027-06-30,100,50,50,docs/ECO-GRD-0001.pdf
+ECO-TSH-0002,T-shirt Terra,GOTS,2026-09-30,100,70,70,docs/ECO-TSH-0002.pdf
+ECO-SNK-0003,Sneakers ReRun,,,105,40,40,docs/ECO-SNK-0003.pdf
+ECO-CRN-0004,Carnet Releaf,FSC,2028-03-01,100,80,60,docs/ECO-CRN-0004.pdf
+ECO-SHP-0005,Shampooing Clear,EU Ecolabel,2027-12-01,100,30,30,
+ECO-BGI-0006,Bougie Sève,EU Ecolabel,31/02/2027,100,20,20,docs/ECO-BGI-0006.pdf
+ECO-SAC-0007,Sac Rivage,GOTS,2027-04-15,99.7,60,60,docs/ECO-SAC-0007.pdf
+ECO-TAP-0008,Tapis Mousse,,,99.2,25,25,
